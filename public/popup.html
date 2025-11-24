@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IP Insight</title>
+    <link rel="stylesheet" href="popup/styles.css">
+</head>
+
+<body>
+    <div id="app">
+        <header>
+            <h1>IP Insight</h1>
+            <div id="hostname" class="hostname">Loading...</div>
+        </header>
+
+        <main id="main-content" class="hidden">
+            <div class="card">
+                <div class="row">
+                    <span class="label">IP Address</span>
+                    <span class="value" id="ip-address">---</span>
+                </div>
+                <div class="row">
+                    <span class="label">Location</span>
+                    <span class="value" id="location">---</span>
+                </div>
+                <div class="row">
+                    <span class="label">ISP / ASN</span>
+                    <span class="value" id="asn">---</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="section-title">Technology</div>
+                <div class="tags" id="tech-tags">
+                    <!-- Tags injected here -->
+                </div>
+            </div>
+
+            <button id="toggle-details" class="btn-secondary">Show Detailed Info</button>
+
+            <div id="details-view" class="hidden">
+                <div class="card">
+                    <div class="section-title">Headers</div>
+                    <pre id="headers-content"></pre>
+                </div>
+                <div class="card">
+                    <div class="section-title">Raw Data</div>
+                    <pre id="raw-json"></pre>
+                </div>
+            </div>
+
+            <button id="clear-cache" class="btn-text">Clear Cache & Data</button>
+        </main>
+
+        <div id="error-view" class="hidden error"></div>
+        <div id="loading-view" class="loading">Analyzing...</div>
+    </div>
+    <script src="popup/index.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,15 @@
+{
+    "name": "ip-insight",
+    "version": "1.0.0",
+    "description": "Analyze remote IPs, headers, and tech stack of the current website.",
+    "scripts": {
+        "build": "bun run build.ts",
+        "watch": "bun --watch build.ts",
+        "clean": "rm -rf build"
+    },
+    "devDependencies": {
+        "@types/chrome": "^0.0.268",
+        "bun-types": "latest",
+        "typescript": "^5.0.0"
+    }
+}
